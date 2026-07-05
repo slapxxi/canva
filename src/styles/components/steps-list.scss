@@ -1,0 +1,83 @@
+.steps-list {
+  $marker-size: 44px;
+  $marker-size-sm: 30px;
+
+  @include reset-list;
+
+  > *:last-child {
+    .steps-list-marker-container {
+      &::before,
+      .steps-list-icon {
+        display: none;
+      }
+    }
+  }
+
+  &-item {
+    @include stack;
+    display: flex;
+    gap: space(5);
+
+    @media (max-width: $screen-md-max) {
+      gap: space(2.5);
+    }
+  }
+
+  &-marker-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    color: $c-steps-list-marker-icon;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: $marker-size + 10px;
+      left: 50%;
+      height: calc(100% - $marker-size - 11px);
+      width: 2px;
+      background-color: $c-steps-list-marker-icon;
+      transform: translateX(-50%);
+
+      @media (max-width: $screen-md-max) {
+        top: $marker-size-sm + 10px;
+        height: calc(100% - $marker-size-sm - 11px);
+        width: 1px;
+      }
+    }
+  }
+
+  &-icon {
+    width: 18px;
+    z-index: 10;
+
+    @media (max-width: $screen-md-max) {
+      width: 12px;
+    }
+  }
+
+  &-marker {
+    @include text(lg);
+    width: $marker-size;
+    height: $marker-size;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    line-height: 0;
+    letter-spacing: 0.16px;
+    text-align: center;
+    background-color: $c-steps-list-marker-bg;
+    color: $c-steps-list-marker;
+    border-radius: 50%;
+    z-index: 10;
+
+    @media (max-width: $screen-md-max) {
+      width: $marker-size-sm;
+      height: $marker-size-sm;
+      font-size: 18px;
+    }
+  }
+}

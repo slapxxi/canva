@@ -1,0 +1,218 @@
+@use "sass:string";
+
+$text-sizes: (
+  2xs: 7px,
+  xs: 12px,
+  sm: 14px,
+  md: 16px,
+  lg: 22px,
+  xl: 26px,
+  5xl: 44px,
+  7xl: 72px
+);
+
+@mixin text($size: md) {
+  font-size: map-get($text-sizes, $size);
+}
+
+$heading-sizes: (
+  // 16px
+  xs: map-get($text-sizes, md),
+  // 26px
+  sm: map-get($text-sizes, xl),
+  // 44px
+  lg: map-get($text-sizes, 5xl),
+  // 72px
+  xl: map-get($text-sizes, 7xl)
+);
+
+$heading-weights: (
+  xs: 600,
+  sm: 600,
+  lg: 700,
+  xl: 700
+);
+
+@mixin heading($size: lg) {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: map-get($heading-sizes, $size);
+  font-family: $font-family-primary;
+  font-weight: map-get($heading-weights, $size);
+  line-height: map-get($heading-sizes, $size);
+}
+
+@mixin reset-button {
+  background: none;
+  border: 0;
+  padding: 0;
+  line-height: 1;
+  color: inherit;
+  cursor: pointer;
+}
+
+@mixin reset-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@mixin container {
+  box-sizing: content-box;
+  padding-left: space(4);
+  padding-right: space(4);
+  max-width: 1330px;
+  margin: 0 auto;
+}
+
+$stack-sizes: (
+  // ~4px
+  xs: space(1),
+  // ~10px
+  sm: space(2.5),
+  // ~20px
+  md: space(5),
+  // ~40px
+  lg: space(10),
+  // ~60px
+  xl: space(15),
+  // ~80px
+  2xl: space(20),
+  // ~120px
+  3xl: space(30),
+  // ~160px
+  4xl: space(40)
+);
+
+@mixin stack($size: md) {
+  margin-bottom: map-get($stack-sizes, $size);
+}
+
+$inset-sizes: (
+  // ~4px
+  xs: space(1),
+  // ~10px
+  sm: space(2.5),
+  // ~20px
+  md: space(5),
+  // ~30
+  lg: space(7.5),
+  // ~40px
+  xl: space(10),
+  // ~60px
+  2xl: space(15),
+  // ~80px
+  3xl: space(20)
+);
+
+@mixin inset($size: md) {
+  padding: map-get($inset-sizes, $size);
+}
+
+@mixin inset-block($size: md) {
+  padding: map-get($inset-sizes, $size) 0;
+}
+
+@mixin inset-block-start($size: md) {
+  padding: map-get($inset-sizes, $size) 0 0 0;
+}
+
+@mixin inset-block-end($size: md) {
+  padding: 0 0 map-get($inset-sizes, $size) 0;
+}
+
+@mixin inset-inline($size: md) {
+  padding: 0 map-get($inset-sizes, $size);
+}
+
+$inset-squish-sizes: (
+  // 10px 16px
+  sm: space(2.5) space(4),
+  // 8px 20px
+  md: space(2) space(5),
+  // 20px 40px
+  lg: space(5) space(10),
+  // 16px 48px
+  xl: space(4) space(12),
+  // 32px 40px
+  2xl: space(8) space(10)
+);
+
+@mixin inset-squish($size: md) {
+  padding: map-get($inset-squish-sizes, $size);
+}
+
+$inset-stretch-sizes: (
+  // 12px 10px
+  sm: space(3) space(2.5),
+  // 20px 12px
+  md: space(5) space(3),
+  // 28px 30px
+  lg: space(7) space(5)
+);
+
+@mixin inset-stretch($size: md) {
+  padding: map-get($inset-squish-sizes, $size);
+}
+
+$icon-sizes: (
+  2xs: space(1.25),
+  xs: space(2),
+  sm: space(4),
+  md: space(6),
+  lg: space(7),
+  xl: space(9)
+);
+
+@mixin icon($size: sm) {
+  width: map-get($icon-sizes, $size);
+  height: map-get($icon-sizes, $size);
+}
+
+$rounded-sizes: (
+  sm: space(1),
+  md: space(2),
+  lg: space(4)
+);
+
+@mixin rounded($size: lg) {
+  border-radius: map-get($rounded-sizes, $size);
+}
+
+$flow-sizes: (
+  // ~4px
+  sm: space(1),
+  // ~8px
+  md: space(2),
+  // ~16px
+  lg: space(4),
+  // ~24px
+  xl: space(6),
+  // ~32px
+  2xl: space(8),
+  // ~40px
+  3xl: space(10)
+);
+
+@mixin flow($size: md) {
+  > * {
+    margin-bottom: map-get($flow-sizes, $size);
+  }
+
+  > *:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  pointer-events: none;
+}

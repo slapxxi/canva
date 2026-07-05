@@ -1,0 +1,84 @@
+@import "_layers.scss";
+
+// settings
+@import "settings/colors";
+@import "settings/fonts";
+@import "settings/variables";
+
+// mixins
+@import "tools/functions";
+@import "tools/mixins";
+
+// generic
+@layer base {
+  @import "generic/normalize";
+  @import "generic/base";
+}
+
+// objects
+@layer objects {
+  @import "objects/logo";
+  @import "objects/card";
+  @import "objects/round-badge";
+  @import "objects/section-title";
+}
+
+// components
+@layer components {
+  @import "components/button";
+  @import "components/icon-button";
+  @import "components/highlight";
+  @import "components/gdpr";
+  @import "components/mobile-app-card";
+  @import "components/appbanner";
+  @import "components/slider-controls";
+  @import "components/page-header";
+  @import "components/page-banner";
+  @import "components/steps-list";
+  @import "components/tabs";
+
+  // inputs
+  @import "components/range-input";
+
+  // fields
+  @import "components/range-field";
+
+  //forms
+  @import "components/form-loan-calculator";
+
+  // blocks
+  @import "components/first-loan-free-block";
+}
+
+@layer layout {
+  @import "components/header";
+  @import "components/footer";
+
+  @import "components/layout-sidebar";
+
+  // landing page
+  @import "components/hero";
+  @import "components/docs";
+  @import "components/free-offer";
+  @import "components/howthisworks";
+  @import "components/news";
+  @import "components/rating";
+  @import "components/stats";
+  @import "components/testimonials";
+  @import "components/menu";
+  @import "components/menu-button";
+
+  // how-it-works page
+  @import "components/howitworks-layout";
+  @import "components/howitworks-header";
+  @import "components/howitworks-banner";
+  @import "components/howitworks-sidebar";
+  @import "components/howitworks-content";
+
+  // products
+  @import "components/products-header";
+  @import "components/products-banner";
+  @import "components/products-content";
+}
+
+// utilities

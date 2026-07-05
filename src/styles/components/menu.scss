@@ -1,0 +1,97 @@
+.menu {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+  visibility: hidden;
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  background-color: $c-header-bg-sm;
+  color: $c-header-sm;
+  font-weight: 600;
+  z-index: 20;
+
+  @media (max-width: $screen-md-max) {
+    display: flex;
+  }
+}
+
+.menu-header {
+  border-bottom: 1px solid $c-header-border-sm;
+  background-color: $c-header-bg-sm;
+}
+
+.menu-topnav {
+  display: flex;
+  min-height: 53px;
+  align-items: center;
+  gap: space(4);
+  padding: space(3) space(4);
+  border-bottom: 2px solid $c-header-border-sm;
+}
+
+.menu-personal {
+  font-weight: 600;
+
+  a {
+    @include inset-squish(sm);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &-badge {
+    @include icon(lg);
+    display: none;
+    color: $c-menu-icon;
+    margin-left: auto;
+
+    @media (max-width: $screen-md-max) {
+      display: inline-flex;
+    }
+  }
+}
+
+.menu-nav {
+  border-bottom: 2px solid $c-header-border-sm;
+
+  &-list {
+    @include reset-list;
+  }
+
+  &-item {
+    @include inset-squish(sm);
+    display: flex;
+    align-items: center;
+    gap: space(1);
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &-icon {
+    @include icon(2xs);
+  }
+}
+
+.menu-payment {
+  @include inset-squish(sm);
+
+  &-button {
+    @include rounded(lg);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &-icon {
+    @include icon(sm);
+  }
+}
+
+.menu-card {
+  margin-top: auto;
+  border-radius: 0;
+  box-shadow: none;
+}

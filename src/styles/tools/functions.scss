@@ -1,0 +1,5 @@
+$base-scaling-unit: 4px;
+
+@function space($size) {
+  @return $size * $base-scaling-unit;
+}

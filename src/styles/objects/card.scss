@@ -1,0 +1,11 @@
+.card {
+  @include rounded(lg);
+  background-color: $c-card-bg;
+  box-shadow: $shadow;
+  color: $c-card;
+}
+
+.card-subdued {
+  box-shadow: none;
+  background-color: $c-card-subdued-bg;
+}

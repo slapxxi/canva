@@ -1,0 +1,7 @@
+<svg fill="none" viewBox="0 0 28 28">
+  <g stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2">
+    <line strokeWidth="2" x1="2" x2="26" y1="8" y2="8" />
+    <line strokeWidth="2" x1="2" x2="26" y1="16" y2="16" />
+    <line strokeWidth="2" x1="2" x2="26" y1="24" y2="24" />
+  </g>
+</svg>

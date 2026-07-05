@@ -1,0 +1,11 @@
+.layout-sidebar {
+  @include container;
+  display: grid;
+  grid-template-columns: minmax(380px, 33.5%) 1fr;
+  gap: space(15);
+
+  @media (max-width: $screen-md-max) {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

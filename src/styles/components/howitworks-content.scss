@@ -1,0 +1,82 @@
+.howitworks-content {
+  color: $c-howitworks-content;
+
+  @media (max-width: $screen-md-max) {
+    @include stack(xl);
+  }
+
+  &-title {
+    @include stack;
+    margin-top: 0;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 32px;
+    letter-spacing: 0.23px;
+
+    @media (max-width: $screen-md-max) {
+      @include text(lg);
+      line-height: 26px;
+      letter-spacing: 0.16px;
+    }
+  }
+
+  &-text {
+    @include text(lg);
+    @include stack(xl);
+    @include flow(lg);
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0.16px;
+
+    @media (max-width: $screen-md-max) {
+      @include text;
+      line-height: 24px;
+      letter-spacing: 0.11px;
+    }
+  }
+
+  &-steps {
+    @include inset-squish(2xl);
+
+    @media (max-width: $screen-md-max) {
+      @include inset;
+    }
+
+    &-title {
+      @include stack;
+      @include text(lg);
+      margin-top: space(3);
+      font-weight: 600;
+      letter-spacing: 0.16px;
+
+      @media (max-width: $screen-md-max) {
+        @include stack(sm);
+        margin-top: 0;
+        font-size: 18px;
+        line-height: 20px;
+        letter-spacing: 0.16px;
+      }
+    }
+
+    &-text {
+      @include text;
+      line-height: 22px;
+      letter-spacing: 0.11px;
+
+      @media (max-width: $screen-md-max) {
+        @include text(sm);
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0.11px;
+      }
+    }
+
+    &-link {
+      padding-left: space(16);
+
+      @media (max-width: $screen-md-max) {
+        padding-left: space(10);
+      }
+    }
+  }
+}

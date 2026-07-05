@@ -1,0 +1,9 @@
+.logo {
+  height: 38px;
+}
+
+.logo-sm {
+  @media (max-width: $screen-md-max) {
+    height: 26px;
+  }
+}

@@ -1,0 +1,54 @@
+.first-loan-free-block {
+  &-title {
+    @include heading(xl);
+    @include stack;
+    @include inset-block-start(2xl);
+
+    @media (max-width: $screen-md-max) {
+      @include stack(sm);
+      @include text(lg);
+      font-weight: 600;
+      line-height: 26px;
+      letter-spacing: 0.16px;
+      padding: 0;
+    }
+
+    &-highlight {
+      font-weight: inherit;
+
+      @media (max-width: $screen-md-max) {
+        color: $c-hero-highlight;
+      }
+    }
+  }
+
+  &-text {
+    @include stack;
+    @include text(lg);
+    margin-top: 0;
+
+    @media (max-width: $screen-md-max) {
+      display: none;
+    }
+  }
+
+  &-button {
+    align-self: start;
+    font-weight: 600;
+
+    @media (max-width: $screen-md-max) {
+      background-color: $c-hero-button-bg-sm;
+      color: $c-hero-button-sm;
+    }
+  }
+
+  &-img {
+    display: none;
+
+    @media (max-width: $screen-md-max) {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+}

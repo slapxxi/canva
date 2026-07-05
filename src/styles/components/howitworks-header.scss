@@ -1,0 +1,9 @@
+.howitworks-header {
+  @include stack(lg);
+  margin-top: space(11);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+    margin-top: 0;
+  }
+}

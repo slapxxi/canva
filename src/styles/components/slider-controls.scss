@@ -1,0 +1,33 @@
+.slider-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: space(5);
+
+  &-button {
+    @include reset-button;
+    line-height: 0;
+    color: $c-slider-controls-button;
+
+    &-active,
+    &:active {
+      color: $c-slider-controls-button-active;
+
+      .slider-controls-dot {
+        transform: scale(1.6);
+      }
+    }
+
+    &[disabled] {
+      opacity: 0.2;
+    }
+  }
+
+  &-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  &-arrow {
+    width: 50px;
+  }
+}

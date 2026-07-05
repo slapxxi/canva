@@ -1,0 +1,17 @@
+.icon-button {
+  @include text;
+  display: flex;
+  align-items: center;
+  gap: space(2);
+  padding: space(2) space(4);
+
+  @media (max-width: $screen-md-max) {
+    @include text(xs);
+    gap: space(1);
+  }
+
+  &-icon {
+    width: 18px;
+    transform: translateY(1px);
+  }
+}

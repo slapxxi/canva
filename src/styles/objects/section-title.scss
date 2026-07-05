@@ -1,0 +1,7 @@
+.section-title {
+  @include heading(lg);
+
+  @media (max-width: $screen-md-max) {
+    @include heading(sm);
+  }
+}

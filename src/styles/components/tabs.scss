@@ -1,0 +1,25 @@
+.tabs {
+  &-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: space(2);
+  }
+
+  &-trigger {
+    @include inset-squish(sm);
+    @include text;
+    @include rounded(md);
+    border: 0;
+    background-color: $c-tabs-trigger-bg;
+    color: $c-tabs-trigger;
+    font-weight: 600;
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+
+    &-active {
+      background-color: $c-tabs-trigger-bg-active;
+      color: $c-tabs-trigger-active;
+    }
+  }
+}

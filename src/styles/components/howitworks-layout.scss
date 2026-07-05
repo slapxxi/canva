@@ -1,0 +1,7 @@
+.howitworks-layout {
+  @include stack(2xl);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+  }
+}

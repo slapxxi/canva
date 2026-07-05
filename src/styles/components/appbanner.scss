@@ -1,0 +1,61 @@
+.appbanner {
+  @include inset-squish(sm);
+  @include text(2xs);
+  display: none;
+  align-items: flex-start;
+  gap: space(4);
+  background-color: $c-appbanner-bg;
+  color: $c-appbanner;
+
+  @media (max-width: $screen-md-max) {
+    display: flex;
+  }
+
+  &:has(:checked) {
+    display: none !important; // to be able to close the banner without worrying about specificity
+  }
+
+  &-input {
+    display: none;
+  }
+
+  &-content {
+    display: flex;
+    gap: space(4);
+    flex: 1;
+
+    &-container {
+      display: flex;
+      flex-direction: column;
+      align-self: center;
+      gap: space(1);
+    }
+
+    &-icon {
+      flex-shrink: 0;
+      width: 54px;
+      height: 54px;
+    }
+
+    &-title {
+      @include text(sm);
+      margin: 0;
+      color: $c-appbanner-title;
+    }
+
+    &-text {
+      margin: 0;
+    }
+
+    &-button {
+      align-self: center;
+      padding: space(2.5) space(3);
+      margin-left: auto;
+    }
+  }
+
+  &-icon {
+    @include icon(sm);
+    color: $c-appbanner-icon;
+  }
+}

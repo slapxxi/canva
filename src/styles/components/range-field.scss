@@ -1,0 +1,66 @@
+.range-field {
+  color: $c-field-range;
+
+  &:has(.range-input-handle-dragging) {
+    user-select: none;
+  }
+
+  &-label {
+    @include text;
+    align-self: center;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.11px;
+  }
+
+  &-input-container {
+    @include rounded(sm);
+    @include text(lg);
+    display: inline-flex;
+    gap: space(1);
+    align-items: center;
+    padding: space(1) space(2.5);
+    max-width: 130px;
+    background-color: $c-field-range-input-bg;
+
+    &:focus-within {
+      outline: 2px solid $c-field-range-input-outline;
+    }
+  }
+
+  &-input {
+    background-color: transparent;
+    border: 0;
+    text-align: right;
+    width: 100%;
+    outline: none;
+    color: inherit;
+    line-height: 1;
+  }
+
+  &-row {
+    @include stack(sm);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &-slider {
+    @include stack(xs);
+  }
+
+  &-marks {
+    @include text(sm);
+    user-select: none;
+    display: flex;
+    justify-content: space-between;
+    line-height: 20px;
+    letter-spacing: 0.09px;
+    color: $c-field-range-mark;
+    opacity: 0.6;
+  }
+
+  &-unit {
+    padding: 0;
+    margin: 0;
+  }
+}

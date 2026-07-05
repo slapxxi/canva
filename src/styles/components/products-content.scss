@@ -1,0 +1,143 @@
+.products-content {
+  background-color: $c-products-bg;
+  color: $c-products-content;
+
+  &-container {
+    @include container;
+    padding-top: space(15);
+
+    @media (max-width: $screen-md-max) {
+      padding-top: space(8);
+    }
+  }
+
+  &-tabs {
+    @include stack(3xl);
+    text-align: center;
+
+    @media (max-width: $screen-md-max) {
+      @include stack(lg);
+    }
+
+    &-list {
+      @include stack(xl);
+      display: inline-flex;
+      margin-left: auto;
+      margin-right: auto;
+
+      @media (max-width: $screen-md-max) {
+        @include stack;
+      }
+    }
+
+    &-content {
+      display: grid;
+      gap: space(7);
+      grid-template-columns: repeat(auto-fit, minmax(157px, 243px));
+      place-content: center;
+      text-align: left;
+
+      @media (max-width: $screen-md-max) {
+        grid-template-columns: repeat(auto-fit, minmax(156px, 1fr));
+        gap: space(4);
+      }
+    }
+  }
+
+  &-card {
+    display: flex;
+    flex-direction: column;
+    padding-top: space(7);
+    padding-bottom: space(7);
+
+    @media (max-width: $screen-md-max) {
+      padding-top: space(4);
+      padding-bottom: space(4);
+    }
+
+    &-title {
+      @include text;
+      margin-top: 0;
+      font-weight: 600;
+      line-height: 21.8px;
+      letter-spacing: 0px;
+      text-align: center;
+
+      @media (max-width: $screen-md-max) {
+        @include text(sm);
+        line-height: 18px;
+        letter-spacing: -0.35px;
+      }
+    }
+
+    &-amount {
+      @include stack;
+      font-weight: 600;
+      font-size: 48px;
+      line-height: 60px;
+      letter-spacing: -0.5px;
+      text-align: center;
+
+      @media (max-width: $screen-md-max) {
+        @include text(lg);
+        @include stack(sm);
+        line-height: 30px;
+      }
+    }
+
+    &-hr {
+      @include stack;
+      width: 80px;
+      height: 4px;
+      max-width: calc(100% - #{space(4)});
+      background-color: $c-products-content-bg;
+      border: 0;
+    }
+
+    &-text {
+      @include stack;
+      margin-top: 0;
+      padding-left: space(7.5);
+      padding-right: space(7.5);
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 25px;
+      letter-spacing: 0px;
+      text-align: center;
+
+      @media (max-width: $screen-md-max) {
+        @include text(sm);
+        font-weight: 600;
+        line-height: 20px;
+        padding-left: space(4);
+        padding-right: space(4);
+      }
+    }
+
+    &-link {
+      display: flex;
+      padding-left: space(7.5);
+      padding-right: space(7.5);
+
+      @media (max-width: $screen-md-max) {
+        padding-left: space(4);
+        padding-right: space(4);
+      }
+    }
+
+    &-button {
+      @include text(lg);
+      width: 100%;
+      padding: space(4);
+      font-weight: 600;
+      letter-spacing: 0.16px;
+      text-align: center;
+
+      @media (max-width: $screen-md-max) {
+        padding: space(3) space(1);
+        font-size: 18px;
+        letter-spacing: 0.13px;
+      }
+    }
+  }
+}

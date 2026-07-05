@@ -1,0 +1,34 @@
+.page-banner {
+  display: flex;
+
+  &::before,
+  &::after {
+    content: "";
+    flex: 1;
+    background-image: url("/src/assets/images/page_banner_pattern.svg");
+    background-repeat: repeat-x;
+  }
+
+  &::before {
+    background-position: right center;
+  }
+}
+
+.page-banner-main {
+  position: relative;
+  max-width: 866px;
+  width: 100%;
+  aspect-ratio: 866 / 372;
+  background-image: url("/src/assets/images/page_banner_main.svg");
+  background-repeat: no-repeat;
+
+  &-img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}

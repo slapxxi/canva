@@ -1,0 +1,183 @@
+$c-white: #ffffff;
+$c-black: #000000;
+
+$c-gray-50: #fbfbfb;
+$c-gray-100: #f1f2ee;
+$c-gray-400: #afb5aa;
+$c-gray-800: #495247;
+
+$c-purple-100: #d28dfa;
+$c-purple-200: #e7bdff;
+$c-purple-300: #bc48ff;
+$c-purple-400: #c16bf3;
+$c-purple-500: #8948af;
+$c-purple-700: #6b2096;
+$c-purple-800: #762ca2;
+
+$c-orange-500: #ffb404;
+
+// base
+$c-link: $c-purple-500;
+
+$c-selection: $c-white;
+$c-selection-bg: rgba($c-purple-500, 0.8);
+
+// objects
+$c-appbanner: $c-gray-800;
+$c-appbanner-bg: $c-purple-200;
+$c-appbanner-title: $c-purple-800;
+$c-appbanner-icon: $c-gray-400;
+
+$c-bg-primary: $c-white;
+$c-bg-secondary: $c-gray-50;
+
+$c-header: $c-gray-800;
+$c-header-bg: $c-purple-400;
+$c-header-border: $c-gray-100;
+$c-header-logo: $c-purple-500;
+$c-header-link-active: $c-gray-400;
+
+$c-header-sm: $c-gray-800;
+$c-header-bg-sm: $c-white;
+$c-header-border-sm: $c-gray-100;
+$c-header-logo-sm: $c-purple-500;
+
+$c-header-transparent: $c-white;
+$c-header-logo-transparent: $c-white;
+$c-header-logo-transparent-sm: $c-header-logo;
+
+$c-menu-icon: $c-gray-800;
+
+$c-footer: $c-gray-800;
+$c-footer-bg: $c-gray-100;
+$c-footer-border: rgba($c-gray-800, 0.05);
+$c-footer-link-active: $c-gray-400;
+$c-footer-logo: $c-purple-500;
+
+$c-hero: $c-white;
+$c-hero-bg: $c-purple-400;
+$c-hero-highlight: $c-orange-500;
+$c-hero-button-bg-sm: $c-purple-500;
+$c-hero-button-sm: $c-white;
+$c-hero-sm: $c-purple-800;
+
+$c-howthisworks: $c-gray-800;
+$c-howthisworks-bullet: $c-purple-500;
+$c-howthisworks-bullet-bg: $c-purple-200;
+$c-howthisworks-icon: $c-purple-500;
+
+$c-rating: $c-gray-800;
+$c-rating-card-bg: $c-gray-100;
+$c-rating-controls: $c-purple-500;
+
+$c-testimonials: $c-gray-800;
+
+$c-news: $c-gray-800;
+$c-news-card-title: $c-purple-800;
+
+$c-stats: $c-gray-800;
+$c-stats-bg: $c-white;
+$c-stats-border: $c-gray-400;
+$c-stats-bullet: $c-purple-500;
+
+$c-docs: $c-gray-800;
+$c-docs-bg: $c-bg-primary;
+
+// components
+$c-card: $c-gray-800;
+$c-card-bg: $c-white;
+$c-card-subdued-bg: $c-gray-100;
+$c-card-shadow: rgba($c-gray-800, 0.3);
+
+$c-button: $c-gray-800;
+$c-button-bg: $c-gray-800;
+$c-button-border: $c-gray-800;
+$c-button-hover: $c-gray-800;
+$c-button-bg-hover: $c-gray-800;
+$c-button-border-hover: $c-gray-800;
+
+$c-button-fill: $c-gray-800;
+$c-button-bg-fill: $c-gray-100;
+$c-button-border-fill: $c-gray-800;
+$c-button-fill-hover: $c-gray-400;
+$c-button-bg-fill-hover: $c-gray-800;
+$c-button-border-fill-hover: $c-gray-800;
+
+$c-button-outline: $c-purple-500;
+$c-button-bg-outline: transparent;
+$c-button-border-outline: $c-gray-400;
+$c-button-bg-outline-hover: transparent;
+$c-button-outline-hover: $c-gray-400;
+$c-button-border-outline-hover: $c-gray-100;
+
+$c-button-primary: $c-white;
+$c-button-primary-bg: $c-orange-500;
+$c-button-primary-hover: $c-white;
+$c-button-primary-bg-hover: darken($c-orange-500, 5%);
+
+$c-button-secondary: $c-white;
+$c-button-secondary-bg: $c-purple-500;
+$c-button-secondary-hover: $c-white;
+$c-button-secondary-bg-hover: darken($c-purple-500, 5%);
+
+$c-button-em: $c-purple-800;
+$c-button-em-border: $c-purple-500;
+
+$c-testimonial: $c-gray-800;
+$c-testimonial-bg: $c-white;
+$c-testimonial-border: $c-gray-400;
+$c-testimonial-quotemark: $c-purple-500;
+
+$c-gdpr: $c-white;
+$c-gdpr-bg: $c-purple-500;
+
+$c-free-offer: $c-white;
+$c-free-offer-bg: linear-gradient(180deg, $c-purple-500 0%, $c-purple-400 100%);
+$c-free-offer-highlight: $c-orange-500;
+
+$c-highlight-bg: rgba($c-purple-500, 0.2);
+
+$c-round-badge: $c-gray-800;
+$c-round-badge-bg: $c-gray-100;
+
+$c-em: $c-orange-500;
+
+$c-rating-input: $c-orange-500;
+
+$c-slider-controls-button: $c-gray-800;
+$c-slider-controls-button-active: $c-purple-500;
+
+$c-page-header: $c-gray-800;
+
+$c-howitworks-sidebar: $c-gray-800;
+$c-howitworks-sidebar-link: $c-gray-800;
+
+$c-howitworks-content: $c-gray-800;
+
+$c-input-range-rail: $c-gray-100;
+$c-input-range-track: $c-purple-300;
+$c-input-range-handle: $c-purple-300;
+$c-input-range-mark: $c-gray-800;
+
+$c-steps-list-marker: $c-purple-800;
+$c-steps-list-marker-icon: $c-purple-300;
+$c-steps-list-marker-bg: $c-purple-200;
+
+$c-field-range: $c-gray-800;
+$c-field-range-mark: $c-gray-800;
+$c-field-range-input-bg: $c-gray-100;
+$c-field-range-input-outline: rgba($c-purple-500, 0.5);
+
+$c-form-loan-calculator-highlight: $c-orange-500;
+
+$c-tabs-trigger: $c-gray-800;
+$c-tabs-trigger-bg: $c-purple-200;
+$c-tabs-trigger-active: $c-white;
+$c-tabs-trigger-bg-active: $c-orange-500;
+
+$c-icon-button-border: $c-gray-400;
+
+// pages
+$c-products-bg: $c-gray-50;
+$c-products-content: $c-gray-800;
+$c-products-content-bg: $c-orange-500;

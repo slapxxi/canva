@@ -1,0 +1,143 @@
+.header {
+  @include stack;
+  @include inset-block-start(xl);
+  position: relative;
+  border-bottom: 1px solid $c-header-border;
+  color: $c-header;
+  z-index: 10;
+
+  @media (max-width: $screen-md-max) {
+    padding: 0;
+    border-bottom: 1px solid $c-header-border-sm;
+    background-color: $c-header-bg-sm;
+
+    &:has(.menu-btn-toggle:checked) {
+      & ~ .menu {
+        visibility: visible;
+        pointer-events: all;
+      }
+
+      & .menu-btn-icon,
+      & ~ .menu .menu-btn-icon {
+        line:nth-child(1) {
+          transform: rotate(44deg);
+          transition-delay: 100ms;
+        }
+
+        line:nth-child(2) {
+          transform: translateX(-120%);
+          transition-delay: 0;
+        }
+
+        line:nth-child(3) {
+          transform: rotate(-44deg);
+          transition-delay: 100ms;
+        }
+      }
+    }
+  }
+
+  &-container {
+    @include container;
+  }
+
+  &-topnav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (max-width: $screen-md-max) {
+      padding: space(3) 0;
+      align-items: center;
+      justify-content: flex-start;
+      gap: space(4);
+      margin-bottom: 0;
+      background-color: $c-header-bg-sm;
+      color: $c-header-sm;
+    }
+
+    &-button {
+      @media (max-width: $screen-md-max) {
+        display: none;
+      }
+    }
+
+    &-user {
+      display: none;
+      margin-left: auto;
+
+      @media (max-width: $screen-md-max) {
+        display: inline-flex;
+      }
+
+      &-icon {
+        width: 28px;
+        height: 28px;
+      }
+    }
+  }
+
+  &-logo {
+    display: inline-flex;
+    align-items: center;
+    color: $c-header-logo;
+
+    @media (max-width: $screen-md-max) {
+      color: $c-header-logo-sm;
+    }
+  }
+}
+
+.header-nav {
+  @media (max-width: $screen-md-max) {
+    display: none;
+  }
+
+  &-list {
+    @include reset-list;
+    display: flex;
+    justify-content: space-between;
+
+    a {
+      @include inset;
+      gap: space(1);
+      display: flex;
+      align-items: center;
+    }
+
+    a:link,
+    a:visited {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    a:hover,
+    a:active {
+      color: $c-header-link-active;
+    }
+
+    a.active {
+      color: $c-header-link-active;
+    }
+  }
+
+  &-icon {
+    display: inline-flex;
+    align-items: center;
+    width: 5px;
+  }
+}
+
+.header-transparent {
+  border-bottom: 0;
+  background-color: transparent;
+  color: $c-header-transparent;
+
+  .header-logo {
+    color: $c-header-logo-transparent;
+
+    @media (max-width: $screen-md-max) {
+      color: $c-header-logo-transparent-sm;
+    }
+  }
+}

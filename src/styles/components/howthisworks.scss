@@ -1,0 +1,186 @@
+.howthisworks {
+  @include stack(4xl);
+  @include inset-block;
+  background-color: $c-bg-secondary;
+  color: $c-howthisworks;
+
+  @media (max-width: $screen-md-max) {
+    @include stack(lg);
+  }
+
+  &-container {
+    @include container;
+  }
+
+  &-title {
+    @include stack(xl);
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+    }
+  }
+
+  &-text {
+    @include text(lg);
+    margin: 0;
+
+    @media (max-width: $screen-md-max) {
+      @include text;
+    }
+  }
+
+  &-steps {
+    @include reset-list;
+    @include stack(xl);
+    display: flex;
+    gap: space(4);
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+      flex-direction: column;
+    }
+
+    & > :last-child {
+      display: none;
+    }
+
+    &-icon {
+      width: 30px;
+      flex-shrink: 0;
+      transform: translateX(1px);
+      fill: $c-howthisworks-icon;
+
+      @media (max-width: $screen-md-max) {
+        display: none;
+      }
+    }
+  }
+}
+
+.howthisworks-step {
+  @include inset;
+  position: relative;
+  flex: 1;
+
+  @media (max-width: $screen-md-max) {
+    @include inset(sm);
+    display: flex;
+    align-items: center;
+    gap: space(2);
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  &-bullet {
+    @include text(lg);
+    @include icon(xl);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: $c-howthisworks-bullet-bg;
+    font-weight: 700;
+    line-height: 1;
+    color: $c-howthisworks-bullet;
+
+    @media (max-width: $screen-md-max) {
+      @include icon(lg);
+      @include inset(xs);
+      @include text(sm);
+      top: initial;
+      bottom: 8px;
+      left: 8px;
+      font-weight: 600;
+    }
+  }
+
+  &-title {
+    @include text(lg);
+    @include stack(xs);
+    margin-top: 0;
+    font-weight: 600;
+
+    @media (max-width: $screen-md-max) {
+      @include text;
+    }
+  }
+
+  &-text {
+    @include stack(sm);
+    @include text;
+    margin-top: 0;
+
+    @media (max-width: $screen-md-max) {
+      @include text(sm);
+      margin-bottom: 0;
+    }
+  }
+
+  &:nth-of-type(3) {
+    .howthisworks-step-img {
+      width: 200px;
+      height: 200px;
+      margin-top: -23px;
+
+      @media (max-width: $screen-md-max) {
+        width: 80px;
+        height: 80px;
+        margin-top: 0;
+      }
+    }
+  }
+
+  &-img {
+    @include stack;
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: fill;
+
+    @media (max-width: $screen-md-max) {
+      width: 80px;
+      height: 80px;
+      margin-left: 0;
+      margin-right: 0;
+      margin-bottom: 0;
+    }
+  }
+}
+
+.howthisworks-details {
+  display: flex;
+  gap: space(15);
+
+  @media (max-width: $screen-md-max) {
+    gap: space(4);
+    flex-direction: column;
+  }
+
+  &-text {
+    @include stack;
+    @include text(lg);
+    margin-top: 0;
+    line-height: 32px;
+
+    @media (max-width: $screen-md-max) {
+      @include text(sm);
+      line-height: 22px;
+    }
+  }
+
+  &-card {
+    min-width: $w-md;
+    box-shadow: $shadow-sm;
+
+    @media (max-width: $screen-md-max) {
+      min-width: auto;
+    }
+  }
+}

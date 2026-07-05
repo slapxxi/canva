@@ -1,0 +1,65 @@
+.howitworks-sidebar {
+  color: $c-howitworks-sidebar;
+
+  @media (max-width: $screen-md-max) {
+    @include stack(lg);
+    display: grid;
+    order: 2;
+  }
+
+  &-list {
+    @include reset-list;
+    @include inset;
+    @include flow(sm);
+
+    @media (max-width: $screen-md-max) {
+      display: flex;
+      gap: space(4);
+      order: 2;
+      padding: 0;
+      overflow-x: auto;
+
+      & > * {
+        min-width: max-content;
+      }
+    }
+  }
+
+  &-link {
+    @include text;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.11px;
+    color: $c-howitworks-sidebar-link;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      color: lighten($c-howitworks-sidebar-link, 20%);
+    }
+  }
+
+  &-calc {
+    @include inset;
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+      order: 1;
+      box-shadow: none;
+      padding: 0;
+    }
+
+    &-form {
+      @include stack;
+    }
+  }
+
+  &-extra {
+    display: none;
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+      display: block;
+    }
+  }
+}

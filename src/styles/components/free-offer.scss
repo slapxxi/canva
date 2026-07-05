@@ -1,0 +1,94 @@
+.free-offer {
+  margin-top: 140px;
+  margin-bottom: 180px;
+  color: $c-free-offer;
+  background: $c-free-offer-bg;
+
+  @media (max-width: $screen-md-max) {
+    margin-top: 180px;
+    margin-bottom: 30px;
+  }
+
+  &-container {
+    @include container;
+    position: relative;
+    display: flex;
+
+    @media (max-width: $screen-md-max) {
+      flex-direction: column;
+      overflow-y: visible;
+      margin-top: 100px;
+    }
+  }
+
+  &-inner {
+    flex: 1.4;
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    @media (max-width: $screen-md-max) {
+      padding: 0 0 30px 0;
+      order: 2;
+    }
+  }
+
+  &-text {
+    @include stack(lg);
+    @include text(5xl);
+    margin-top: 0;
+    font-weight: 700;
+    line-height: 54px;
+    letter-spacing: 0.23px;
+
+    @media (max-width: $screen-md-max) {
+      font-weight: 600;
+      font-size: 22px;
+      line-height: 26px;
+      letter-spacing: 0.16px;
+    }
+
+    &-highlight {
+      font-weight: inherit;
+      color: $c-free-offer-highlight;
+    }
+  }
+
+  &-button {
+    @include stack(sm);
+
+    @media (max-width: $screen-md-max) {
+      width: 100%;
+    }
+  }
+
+  &-small {
+    @include text(xs);
+    display: block;
+    opacity: 0.6;
+  }
+
+  &-img {
+    overflow: visible;
+    flex: 1;
+    transform: translateX(-10%);
+
+    @media (max-width: $screen-md-max) {
+      order: 1;
+      flex: initial;
+      height: 300px;
+      transform: none;
+    }
+
+    &-image {
+      y: 50%;
+      width: 891px;
+      transform: translateY(-451px) translateX(-28%);
+
+      @media (max-width: $screen-md-max) {
+        y: initial;
+        width: 592px;
+        transform: translate(50%, 100%) translate(-230px, -500px);
+      }
+    }
+  }
+}

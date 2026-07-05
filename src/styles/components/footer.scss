@@ -1,0 +1,136 @@
+.footer {
+  padding-top: space(20);
+  padding-bottom: space(5);
+  background-color: $c-footer-bg;
+  color: $c-footer;
+
+  @media (max-width: $screen-md-max) {
+    padding-top: space(7);
+  }
+
+  &-container {
+    @include container;
+  }
+
+  &-sections {
+    display: flex;
+    gap: space(4);
+    margin-bottom: space(5);
+
+    @media (max-width: $screen-md-max) {
+      display: none;
+    }
+  }
+
+  &-section {
+    flex: 1;
+
+    &-title {
+      @include heading(xs);
+      @include stack(sm);
+    }
+
+    &-list {
+      @include reset-list;
+      display: flex;
+      flex-direction: column;
+      gap: space(4);
+    }
+  }
+
+  &-link,
+  &-link:link,
+  &-link:visited {
+    color: $c-footer;
+    text-decoration: none;
+  }
+
+  &-link:hover,
+  &-link:active {
+    text-decoration: underline;
+  }
+
+  &-legal {
+    @include text(xs);
+    display: flex;
+    flex-direction: column;
+    gap: space(5);
+    padding: space(5) 0;
+    border-bottom: 1px solid $c-footer-border;
+    opacity: 0.8;
+    line-height: 15px;
+    letter-spacing: 0.08px;
+
+    @media (max-width: $screen-md-max) {
+      gap: space(3);
+    }
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &-text {
+      margin: 0;
+    }
+  }
+
+  &-map {
+    @include text(sm);
+    line-height: 15px;
+    letter-spacing: 0.08px;
+    border-bottom: 1px solid $c-footer-border;
+    border-top: 1px solid $c-footer-border;
+    padding: space(5) 0;
+    opacity: 0.8;
+
+    @media (max-width: $screen-md-max) {
+      border: 0;
+    }
+  }
+}
+
+.footer-header {
+  @include stack;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: space(2);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+    display: block;
+  }
+
+  &-logo {
+    color: $c-footer-logo;
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+    }
+  }
+
+  &-link {
+    color: inherit;
+  }
+
+  &-card {
+    box-shadow: $shadow-sm;
+  }
+
+  &-card-lg {
+    flex: 1;
+    max-width: 650px;
+
+    @media (max-width: $screen-md-max) {
+      display: none;
+    }
+  }
+
+  &-card-sm {
+    display: none;
+
+    @media (max-width: $screen-md-max) {
+      display: flex;
+    }
+  }
+}

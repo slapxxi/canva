@@ -1,0 +1,65 @@
+.docs {
+  @include stack(2xl);
+  background-color: $c-docs-bg;
+  color: $c-docs;
+}
+
+.docs-title {
+  @include container;
+  @include stack(lg);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+  }
+}
+
+.docs-list {
+  @include reset-list;
+  @include container;
+  @include stack(xl);
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  gap: space(20);
+
+  @media (max-width: $screen-md-max) {
+    @include stack(lg);
+  }
+}
+
+.docs-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+
+  &-img {
+    @include stack;
+    max-width: 200px;
+  }
+
+  &-link {
+    color: $c-docs;
+    text-decoration: none;
+    text-align: center;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.docs-controls {
+  @include container;
+  @include stack;
+  display: none;
+  justify-content: center;
+
+  @media (max-width: $screen-md-max) {
+    display: flex;
+  }
+}
+
+.docs-footer {
+  @include container;
+}

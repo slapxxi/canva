@@ -1,0 +1,69 @@
+.news {
+  @include container;
+  @include stack(2xl);
+  color: $c-news;
+
+  @media (max-width: $screen-md-max) {
+    @include stack(sm);
+  }
+}
+
+.news-title {
+  @include stack(lg);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+  }
+}
+
+.news-list {
+  @include reset-list;
+  @include stack(lg);
+  display: flex;
+  gap: space(15);
+
+  @media (max-width: $screen-md-max) {
+    @include stack;
+    flex-direction: column;
+    gap: space(5);
+  }
+}
+
+.news-card {
+  @include inset(xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: space(3);
+  flex: 1;
+  max-height: 300px;
+
+  @media (max-width: $screen-md-max) {
+    @include inset;
+  }
+
+  &-title {
+    @include text(lg);
+    text-decoration: none;
+    font-weight: 600;
+    color: $c-news-card-title;
+
+    @media (max-width: $screen-md-max) {
+      @include text;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &-datetime {
+    @include text(xs);
+    opacity: 0.6;
+  }
+}
+
+.news-buttons {
+  display: flex;
+  gap: space(3);
+}

@@ -1,0 +1,133 @@
+.testimonials {
+  @include stack(2xl);
+  color: $c-testimonials;
+
+  &-title {
+    @include container;
+    @include stack(lg);
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+    }
+  }
+
+  &-items {
+    @include container;
+    @include stack(lg);
+    display: flex;
+    gap: space(7);
+    overflow-x: auto;
+
+    @media (max-width: $screen-md-max) {
+      @include stack;
+    }
+  }
+
+  &-controls {
+    @include container;
+    @include stack(lg);
+    display: flex;
+    justify-content: center;
+
+    &-lg {
+      @media (max-width: $screen-md-max) {
+        display: none;
+      }
+    }
+
+    &-sm {
+      display: none;
+
+      @media (max-width: $screen-md-max) {
+        display: flex;
+      }
+    }
+  }
+
+  &-item {
+    @include inset(lg);
+    @include rounded(lg);
+    display: flex;
+    gap: space(6);
+    flex: 1;
+    min-width: 270px;
+    border: 1px solid $c-testimonial-border;
+    margin: 0;
+    background-color: $c-testimonial-bg;
+    color: $c-testimonial;
+
+    @media (max-width: $screen-md-max) {
+      flex-shrink: 0;
+      flex-direction: column;
+    }
+
+    &-content {
+      display: flex;
+      flex-direction: column;
+      gap: space(5);
+    }
+
+    &-quotemark {
+      max-width: 36px;
+      align-self: flex-start;
+      fill: $c-testimonial-quotemark;
+    }
+
+    &-quote {
+      margin: 0;
+
+      &-text {
+        @include text;
+        margin: 0;
+        line-height: 28px;
+        font-style: italic;
+        line-height: 22px;
+        letter-spacing: 0.11px;
+
+        @media (max-width: $screen-md-max) {
+          @include text(sm);
+        }
+      }
+    }
+
+    &-footer {
+      display: flex;
+      flex-direction: column;
+
+      &-author {
+        @include stack(xs);
+        @include text;
+        font-weight: 600;
+        line-height: 22px;
+        letter-spacing: 0.11px;
+      }
+
+      &-datetime {
+        @include text(xs);
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 20px;
+        letter-spacing: 0.09px;
+      }
+    }
+  }
+}
+
+.testimonials-info {
+  @include container;
+
+  &-text {
+    @include text(lg);
+    @include stack(lg);
+    margin-top: 0;
+    line-height: 32px;
+    letter-spacing: 0.16px;
+
+    @media (max-width: $screen-md-max) {
+      @include text;
+      @include stack(sm);
+      line-height: 24px;
+      letter-spacing: 0.11px;
+    }
+  }
+}

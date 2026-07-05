@@ -1,0 +1,41 @@
+.gdpr {
+  @include inset-squish(lg);
+  @include rounded(lg);
+  @include text(sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: space(2);
+  background-color: $c-gdpr-bg;
+  color: $c-gdpr;
+
+  @media (max-width: $screen-md-max) {
+    @include inset-squish(sm);
+    @include text(xs);
+    gap: 1px;
+    border-radius: 0;
+  }
+
+  &-link {
+    font-weight: 600;
+    text-decoration: underline;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+
+    &:link,
+    &:visited {
+      color: $c-gdpr;
+    }
+
+    &:hover,
+    &:active {
+      text-decoration: none;
+    }
+  }
+
+  &-button {
+    min-width: max-content;
+    font-weight: 600;
+  }
+}

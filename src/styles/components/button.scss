@@ -1,0 +1,93 @@
+.button {
+  @include inset-squish;
+  @include text;
+  @include rounded(sm);
+  border: 0;
+  font-family: $font-family-primary;
+  line-height: 1;
+  color: $c-button;
+  cursor: pointer;
+}
+
+// variants
+.button-fill {
+  background-color: $c-button-bg-fill;
+  color: $c-button-fill;
+
+  &:hover {
+    background-color: $c-button-bg-fill-hover;
+    color: $c-button-fill-hover;
+  }
+}
+
+.button-outline {
+  border: 2px solid $c-button-border-outline;
+  background-color: transparent;
+  color: $c-button-outline;
+
+  &:hover {
+    border-color: $c-button-border-outline-hover;
+    background-color: $c-button-bg-outline-hover;
+    color: $c-button-outline-hover;
+  }
+}
+
+.button-primary {
+  background-color: $c-button-primary-bg;
+  color: $c-button-primary;
+
+  &:hover {
+    background-color: $c-button-primary-bg-hover;
+    color: $c-button-primary-hover;
+  }
+}
+
+.button-secondary {
+  background-color: $c-button-secondary-bg;
+  color: $c-button-secondary;
+
+  &:hover {
+    background-color: $c-button-secondary-bg-hover;
+    color: $c-button-secondary-hover;
+  }
+}
+
+// sizes
+.button-xs {
+  @include text(sm);
+  @include inset-squish(sm);
+  border-width: 2px;
+}
+
+.button-sm {
+  @include text;
+  @include inset-squish(md);
+  border-width: 1px;
+}
+
+.button-xl {
+  @include text(lg);
+  @include inset-squish(xl);
+  font-weight: 600;
+}
+
+// colors
+.button-inverse {
+  border-color: $c-button-bg-fill;
+  color: $c-button-bg-fill;
+
+  &:hover {
+    border-color: darken($c-button-bg-fill, 20%);
+    color: darken($c-button-bg-fill, 20%);
+  }
+}
+
+.button-em {
+  border-color: $c-button-em-border;
+  color: $c-button-em;
+
+  &:hover {
+    border-color: lighten($c-button-em-border, 20%);
+    color: lighten($c-button-em, 20%);
+  }
+}

@@ -1,0 +1,10 @@
+.round-badge {
+  @include text;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  border-radius: 50%;
+  background-color: $c-round-badge-bg;
+  color: $c-round-badge;
+}
