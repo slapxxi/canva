@@ -5,13 +5,16 @@
   "type": "module",
   "dependencies": {
     "@hookform/resolvers": "^3.3.4",
+    "@tailwindcss/vite": "^4.3.2",
     "axios": "1.7.4",
+    "gh-pages": "^6.3.0",
     "rc-slider": "^11.1.9",
     "react": "18.2.0",
     "react-datepicker": "7.3.0",
     "react-dom": "18.2.0",
     "react-hook-form": "7.51.1",
     "sass": "1.56.1",
+    "tailwindcss": "^4.3.2",
     "yup": "1.4.0"
   },
   "scripts": {
@@ -19,6 +22,8 @@
     "build": "tsc && vite build --mode staging",
     "build:prod": "tsc && vite build --mode production",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "predeploy": "npm run build:prod",
+    "deploy": "gh-pages -d dist",
     "preview": "vite preview"
   },
   "browserslist": [
@@ -50,7 +55,7 @@
     "react-router-dom": "^6.30.3",
     "tsx": "4.11.0",
     "typescript": "^5.2.2",
-    "vite": "5.1.6",
+    "vite": "^5.2.0",
     "vite-plugin-eslint": "^1.8.1",
     "vite-plugin-svgr": "^4.2.0",
     "vite-tsconfig-paths": "^4.3.2"
